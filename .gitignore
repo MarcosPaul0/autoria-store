@@ -1,0 +1,5 @@
+# Root-level ignores (each app keeps its own .gitignore)
+.env
+.DS_Store
+.idea/
+.claude/settings.local.json
